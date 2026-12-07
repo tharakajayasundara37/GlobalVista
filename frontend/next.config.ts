@@ -2,8 +2,15 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
+  images: {
+    unoptimized: true,
+  },
+
   async rewrites() {
-    const backend = 'http://127.0.0.1:3001';
+    const backend = (
+      process.env.NEXT_PUBLIC_API_URL ||
+      'https://globalvista-d7uz.onrender.com'
+    ).replace(/\/+$/, '');
 
     return [
       {

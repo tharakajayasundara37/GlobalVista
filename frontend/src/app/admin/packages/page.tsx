@@ -2961,7 +2961,7 @@ function getImageUrl(
   if (
     image.startsWith('/uploads/')
   ) {
-    return `${API_URL}${image}`;
+    return image;
   }
 
   return `/images/${image}`;

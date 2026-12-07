@@ -250,7 +250,7 @@ function profilePhoto(path?: string): string {
       relative,
     )
   ) {
-    return `${API_URL}${relative}`;
+    return relative;
   }
 
   if (
@@ -258,7 +258,7 @@ function profilePhoto(path?: string): string {
       path,
     )
   ) {
-    return path;
+    return path.replace(/^https?:\/\/(localhost|127\.0\.0\.1):3001/i, '');
   }
 
   return '';

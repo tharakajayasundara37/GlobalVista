@@ -451,8 +451,9 @@ function PaymentsContent() {
   const imageSrc = useMemo(() => {
     if (pkg?.images && pkg.images.length > 0) {
       const img = pkg.images[0];
+      if (img.startsWith('http://localhost:3001')) return img.replace('http://localhost:3001', '');
       if (img.startsWith('http://') || img.startsWith('https://')) return img;
-      if (img.startsWith('/uploads/')) return `${API_URL}${img}`;
+      if (img.startsWith('/uploads/')) return img;
       return `/images/${img}`;
     }
     return '/images/default-travel.jpg';

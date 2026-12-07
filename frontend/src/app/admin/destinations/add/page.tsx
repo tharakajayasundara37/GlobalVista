@@ -95,14 +95,14 @@ function getApiMessage(data: unknown, fallback: string): string {
   return fallback;
 }
 
-// Images returned as /uploads/destinations/... must point to the NestJS server.
+// Serve committed /uploads/destinations/... from public/ and fall back to backend via Next.js rewrites.
 function publicImageUrl(image: string): string {
   const value = image.trim();
   if (/^https?:\/\//i.test(value)) return value;
-  if (value.startsWith('/uploads/')) return `${DESTINATION_API_URL}${value}`;
-  if (value.startsWith('uploads/')) return `${DESTINATION_API_URL}/${value}`;
+  if (value.startsWith('/uploads/')) return value;
+  if (value.startsWith('uploads/')) return `/${value}`;
   if (value.startsWith('/images/')) return value;
-  return `${DESTINATION_API_URL}/uploads/destinations/${encodeURIComponent(value)}`;
+  return `/uploads/destinations/${encodeURIComponent(value)}`;
 }
 
 export default function AddDestinationPage() {

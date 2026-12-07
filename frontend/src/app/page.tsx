@@ -186,12 +186,11 @@ function getDestinationImage(destination: ApiDestination) {
 
   if (!image) return '/images/globalvista-bg.png';
   if (image.includes('localhost:3001')) {
-    return image.replace(/http:\/\/localhost:3001/g, API_URL);
+    return image.replace(/http:\/\/localhost:3001/g, '');
   }
   if (image.startsWith('http://') || image.startsWith('https://')) {
     return image;
   }
-  if (image.startsWith('/uploads/')) return `${API_URL}${image}`;
   if (image.startsWith('/')) return image;
   return `/images/${image}`;
 }
@@ -376,6 +375,10 @@ function getPackageImage(
     );
   }
 
+  if (image.includes('localhost:3001')) {
+    return image.replace(/http:\/\/localhost:3001/g, '');
+  }
+
   if (
     image.startsWith(
       'http://',
@@ -392,7 +395,7 @@ function getPackageImage(
       '/uploads/',
     )
   ) {
-    return `${API_URL}${image}`;
+    return image;
   }
 
   if (

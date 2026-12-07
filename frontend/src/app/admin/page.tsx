@@ -237,7 +237,9 @@ export default function AdminPage() {
 
   const getProfileImageUrl = (image?: string): string => {
     if (!image) return '';
+    if (image.startsWith('http://localhost:3001')) return image.replace('http://localhost:3001', '');
     if (image.startsWith('http://') || image.startsWith('https://')) return image;
+    if (image.startsWith('/uploads/')) return image;
     return image.startsWith('/') ? `${API_URL}${image}` : `${API_URL}/${image}`;
   };
 

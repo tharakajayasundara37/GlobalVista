@@ -188,29 +188,7 @@ export default function AdminGuidesPage() {
     }
   }, []);
 
-  // Check Admin Authentication
-  useEffect(() => {
-    const token = getToken();
-    const user = getStoredUser();
-
-    if (!token || !user || user.role !== 'ADMIN') {
-      router.replace('/login');
-      return;
-    }
-
-    void fetchGuides();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  // Cleanup Document Object URLs on modal change
-  useEffect(() => {
-    return () => {
-      if (frontDocUrl) URL.revokeObjectURL(frontDocUrl);
-      if (backDocUrl) URL.revokeObjectURL(backDocUrl);
-    };
-  }, [frontDocUrl, backDocUrl]);
-
-  const fetchGuides = async (isRefresh = false) => {
+  const fetchGuides = useCallback(async (isRefresh = false) => {
     const token = getToken();
     if (!token) return;
 
@@ -252,7 +230,28 @@ export default function AdminGuidesPage() {
       setLoading(false);
       setRefreshing(false);
     }
-  };
+  }, [router]);
+
+  // Check Admin Authentication
+  useEffect(() => {
+    const token = getToken();
+    const user = getStoredUser();
+
+    if (!token || !user || user.role !== 'ADMIN') {
+      router.replace('/login');
+      return;
+    }
+
+    void fetchGuides();
+  }, [fetchGuides, router]);
+
+  // Cleanup Document Object URLs on modal change
+  useEffect(() => {
+    return () => {
+      if (frontDocUrl) URL.revokeObjectURL(frontDocUrl);
+      if (backDocUrl) URL.revokeObjectURL(backDocUrl);
+    };
+  }, [frontDocUrl, backDocUrl]);
 
   // Approve Guide
   const handleApprove = async (guideId: string) => {

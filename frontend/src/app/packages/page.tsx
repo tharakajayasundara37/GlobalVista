@@ -117,10 +117,10 @@ function getPackageImage(pkg: ApiPackage) {
   const image = pkg.images?.[0];
   if (!image) return fallbackImages[pkg.destination] || defaultFallbackImage;
   if (image.startsWith('http://localhost:3001')) {
-    return image.replace('http://localhost:3001', API_URL);
+    return image.replace('http://localhost:3001', '');
   }
   if (image.startsWith('http://') || image.startsWith('https://')) return image;
-  if (image.startsWith('/uploads/')) return `${API_URL}${image}`;
+  if (image.startsWith('/uploads/')) return image;
   if (image.startsWith('/images/')) return image;
   return `/images/${image}`;
 }
