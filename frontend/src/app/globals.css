@@ -5731,23 +5731,23 @@ footer {
   justify-content: space-between;
   gap: 14px;
 
-  color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #111113;
+  border: 1px solid rgba(15, 23, 42, 0.12);
   border-radius: 9999px;
-  background: #141416;
+  background: #f1f5f9;
   box-shadow:
-    0 22px 48px rgba(0, 0, 0, 0.45),
-    0 4px 14px rgba(0, 0, 0, 0.28);
+    0 20px 44px rgba(15, 23, 42, 0.24),
+    0 4px 12px rgba(15, 23, 42, 0.12);
 
   transition: box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease;
 }
 
 .hero > .navbar:hover {
-  background: #18181b;
-  border-color: rgba(255, 255, 255, 0.2);
+  background: #f8fafc;
+  border-color: rgba(15, 23, 42, 0.2);
   box-shadow:
-    0 26px 56px rgba(0, 0, 0, 0.52),
-    0 6px 18px rgba(0, 0, 0, 0.32);
+    0 24px 52px rgba(15, 23, 42, 0.28),
+    0 6px 16px rgba(15, 23, 42, 0.14);
 }
 
 /* 1. Left Zone: Circular White Brand Badge */
@@ -5761,14 +5761,15 @@ footer {
   justify-content: center;
   border-radius: 50%;
   background: #ffffff;
-  color: #141416;
+  color: #111113;
+  border: 1px solid rgba(15, 23, 42, 0.14);
   text-decoration: none;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
   transition: transform 0.2s ease, background 0.2s ease;
 }
 
 .hero > .navbar .logo:hover {
-  background: #f4f4f5;
+  background: #ffffff;
   transform: scale(1.04);
 }
 
@@ -5793,10 +5794,10 @@ footer {
   padding: 0 14px;
   border: 1px solid transparent;
   border-radius: 9999px;
-  color: rgba(255, 255, 255, 0.84);
+  color: #111113;
   background: transparent;
   font-size: 13.5px;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.01em;
   white-space: nowrap;
   text-decoration: none;
@@ -5809,16 +5810,16 @@ footer {
 }
 
 .hero > .navbar .navLinks .navItem:hover {
-  color: #ffffff;
-  background: rgba(255, 255, 255, 0.08);
+  color: #000000;
+  background: rgba(15, 23, 42, 0.08);
   border-color: transparent;
 }
 
 .hero > .navbar .navLinks .navItemActive,
 .hero > .navbar .navLinks .navItemActive:hover {
-  color: #ffffff;
-  border-color: rgba(255, 255, 255, 0.14);
-  background: rgba(255, 255, 255, 0.12);
+  color: #000000;
+  border-color: rgba(15, 23, 42, 0.16);
+  background: rgba(15, 23, 42, 0.1);
   box-shadow: none;
 }
 
@@ -5841,26 +5842,26 @@ footer {
   width: 1px;
   height: 26px;
   margin: 0 4px;
-  background: rgba(255, 255, 255, 0.22);
+  background: rgba(15, 23, 42, 0.16);
 }
 
 .hero > .navbar .navIcon {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(15, 23, 42, 0.14);
   display: grid;
   place-items: center;
-  color: #ffffff;
-  background: rgba(255, 255, 255, 0.08);
+  color: #111113;
+  background: rgba(15, 23, 42, 0.05);
   cursor: pointer;
   transition: all 0.2s ease;
 }
 
 .hero > .navbar .navIcon:hover {
-  color: #82e8ff;
-  background: rgba(130, 232, 255, 0.24);
-  border-color: #82e8ff;
+  color: #000000;
+  background: rgba(15, 23, 42, 0.12);
+  border-color: rgba(15, 23, 42, 0.28);
   transform: translateY(-1px);
 }
 
@@ -5877,12 +5878,10 @@ footer {
   gap: 7px;
   height: 40px;
   padding: 0 12px;
-  border: 1px solid rgba(255, 255, 255, 0.24);
+  border: 1px solid rgba(15, 23, 42, 0.14);
   border-radius: 999px;
-  color: #ffffff;
-  background: rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  color: #111113;
+  background: rgba(15, 23, 42, 0.05);
   font-size: 13px;
   font-weight: 750;
   white-space: nowrap;
@@ -5893,43 +5892,43 @@ footer {
 }
 
 .hero > .navbar .currencyCodeLabel {
-  color: #ffffff;
+  color: #111113;
 }
 
 .hero > .navbar .currencySymbolBadge {
-  background: rgba(130, 232, 255, 0.2);
-  border: 1px solid rgba(130, 232, 255, 0.35);
-  color: #ffffff;
+  background: rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.16);
+  color: #111113;
 }
 
 .hero > .navbar .currChevron {
-  color: rgba(255, 255, 255, 0.85);
+  color: #111113;
 }
 
 .hero > .navbar .currencySelectorBtn:hover,
 .hero > .navbar .currencySelectorBtn.currencySelectorActive {
-  color: #ffffff;
-  background: rgba(130, 232, 255, 0.24);
-  border-color: rgba(130, 232, 255, 0.7);
-  box-shadow: 0 4px 14px rgba(24, 184, 231, 0.22);
+  color: #000000;
+  background: rgba(15, 23, 42, 0.12);
+  border-color: rgba(15, 23, 42, 0.28);
+  box-shadow: none;
   transform: translateY(-1px);
 }
 
 .hero > .navbar .currencySelectorBtn:hover .currencyCodeLabel,
 .hero > .navbar .currencySelectorBtn.currencySelectorActive .currencyCodeLabel {
-  color: #ffffff;
+  color: #000000;
 }
 
 .hero > .navbar .currencySelectorBtn:hover .currencySymbolBadge,
 .hero > .navbar .currencySelectorBtn.currencySelectorActive .currencySymbolBadge {
-  background: #18b8e7;
-  border-color: #82e8ff;
+  background: #111113;
+  border-color: #111113;
   color: #ffffff;
 }
 
 .hero > .navbar .currencySelectorBtn:hover .currChevron,
 .hero > .navbar .currencySelectorBtn.currencySelectorActive .currChevron {
-  color: #82e8ff;
+  color: #000000;
 }
 
 .hero > .navbar .languageSelectorWrapper {
@@ -5945,10 +5944,10 @@ footer {
   gap: 6px;
   height: 40px;
   padding: 0 12px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(15, 23, 42, 0.14);
   border-radius: 999px;
-  color: #ffffff;
-  background: rgba(255, 255, 255, 0.08);
+  color: #111113;
+  background: rgba(15, 23, 42, 0.05);
   font-size: 13px;
   font-weight: 750;
   white-space: nowrap;
@@ -5959,9 +5958,9 @@ footer {
 
 .hero > .navbar .language:hover,
 .hero > .navbar .languageActive {
-  color: #ffffff;
-  background: rgba(130, 232, 255, 0.24);
-  border-color: rgba(130, 232, 255, 0.7);
+  color: #000000;
+  background: rgba(15, 23, 42, 0.12);
+  border-color: rgba(15, 23, 42, 0.28);
 }
 
 .hero > .navbar .navCta {
@@ -5971,11 +5970,11 @@ footer {
   gap: 7px;
   height: 46px;
   padding: 0 22px;
-  border: 0;
+  border: 1px solid rgba(15, 23, 42, 0.16);
   border-radius: 9999px;
-  color: #141416;
+  color: #111113;
   background: #ffffff;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
   font-size: 13.5px;
   font-weight: 700;
   white-space: nowrap;
@@ -5986,9 +5985,10 @@ footer {
 }
 
 .hero > .navbar .navCta:hover {
-  color: #141416;
-  background: #f1f5f9;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  color: #000000;
+  background: #ffffff;
+  border-color: rgba(15, 23, 42, 0.3);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.16);
   transform: translateY(-1px);
 }
 
@@ -6000,7 +6000,7 @@ footer {
   padding: 0 8px 0 2px;
   border: 1px solid transparent;
   border-radius: 999px;
-  color: #ffffff;
+  color: #111113;
   background: transparent;
   cursor: pointer;
   flex-shrink: 0;
@@ -6008,8 +6008,8 @@ footer {
 }
 
 .hero > .navbar .profileNav:hover {
-  background: rgba(255, 255, 255, 0.14);
-  border-color: rgba(130, 232, 255, 0.5);
+  background: rgba(15, 23, 42, 0.08);
+  border-color: rgba(15, 23, 42, 0.16);
 }
 
 .hero > .navbar .profileAvatar {
@@ -6020,16 +6020,18 @@ footer {
   place-items: center;
   font-weight: 800;
   font-size: 13px;
+  background: #111113;
+  color: #ffffff;
 }
 
 .hero > .navbar .profileGreeting {
   font-size: 13px;
-  color: rgba(255, 255, 255, 0.88);
+  color: #334155;
   white-space: nowrap;
 }
 
 .hero > .navbar .profileGreeting strong {
-  color: #ffffff;
+  color: #111113;
 }
 
 .hero > .navbar .navMobileToggle {
@@ -6038,96 +6040,96 @@ footer {
   justify-content: center;
   width: 40px;
   height: 40px;
-  border: 1px solid rgba(255, 255, 255, 0.24);
+  border: 1px solid rgba(15, 23, 42, 0.14);
   border-radius: 50%;
-  color: #ffffff;
-  background: rgba(255, 255, 255, 0.1);
+  color: #111113;
+  background: rgba(15, 23, 42, 0.05);
   cursor: pointer;
   transition: all 0.2s ease;
 }
 
 .hero > .navbar .navMobileToggle:hover {
-  background: rgba(130, 232, 255, 0.24);
-  border-color: rgba(130, 232, 255, 0.7);
-  color: #ffffff;
+  background: rgba(15, 23, 42, 0.12);
+  border-color: rgba(15, 23, 42, 0.28);
+  color: #000000;
 }
 
-/* Card-matched dark glass dropdown popovers inside navbar */
+/* Light slate dropdown popovers inside navbar */
 .hero > .navbar .navbarLanguageDropdown,
 .hero > .navbar .navbarCurrencyDropdown {
-  background: #18181b;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
-  color: #ffffff;
+  background: #f8fafc;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.22);
+  color: #111113;
 }
 
 .hero > .navbar .languageDropdownHeader,
 .hero > .navbar .currencyDropdownHeader {
-  border-bottom-color: rgba(255, 255, 255, 0.14);
+  border-bottom-color: rgba(15, 23, 42, 0.1);
 }
 
 .hero > .navbar .languageDropdownHeader,
 .hero > .navbar .currencyDropdownHeader span {
-  color: #8cecff;
+  color: #0f172a;
 }
 
 .hero > .navbar .currencyDropdownHeader small {
-  color: #6ee7b7;
-  background: rgba(16, 185, 129, 0.22);
+  color: #047857;
+  background: rgba(16, 185, 129, 0.14);
 }
 
 .hero > .navbar .languageItem,
 .hero > .navbar .currencyDropdownItem {
-  color: #ffffff;
+  color: #111113;
 }
 
 .hero > .navbar .languageItem:hover,
 .hero > .navbar .languageItemActive,
 .hero > .navbar .currencyDropdownItem:hover,
 .hero > .navbar .currencyDropdownItem.currencyItemActive {
-  background: rgba(130, 232, 255, 0.18);
-  color: #ffffff;
+  background: rgba(15, 23, 42, 0.07);
+  color: #000000;
 }
 
 .hero > .navbar .currencyNames strong {
-  color: #ffffff;
+  color: #111113;
 }
 
 .hero > .navbar .currencyDropdownItem:hover .currencyNames strong,
 .hero > .navbar .currencyDropdownItem.currencyItemActive .currencyNames strong {
-  color: #82e8ff;
+  color: #000000;
 }
 
 .hero > .navbar .languageItemLeft small,
 .hero > .navbar .currencyNames small {
-  color: rgba(255, 255, 255, 0.68);
+  color: #475569;
 }
 
 .hero > .navbar .languageCodeBadge,
 .hero > .navbar .currencyRateBadge {
-  background: rgba(255, 255, 255, 0.1);
-  color: rgba(255, 255, 255, 0.85);
+  background: rgba(15, 23, 42, 0.07);
+  color: #111113;
 }
 
 .hero > .navbar .languageCheckIcon,
 .hero > .navbar .currencyCheckIcon {
-  color: #82e8ff;
+  color: #111113;
 }
 
 .hero > .navbar .currencyDropdownFooter {
-  border-top-color: rgba(255, 255, 255, 0.14);
+  border-top-color: rgba(15, 23, 42, 0.1);
 }
 
 .hero > .navbar .openFullCalculatorBtn {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  color: #ffffff;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.16);
+  color: #111113;
 }
 
 .hero > .navbar .openFullCalculatorBtn:hover {
-  background: rgba(130, 232, 255, 0.24);
-  border-color: #82e8ff;
-  color: #ffffff;
+  background: #f1f5f9;
+  border-color: rgba(15, 23, 42, 0.3);
+  color: #000000;
 }
 
 /* ============================================================
@@ -6191,28 +6193,28 @@ footer {
     align-items: stretch;
     gap: 4px;
     padding: 14px;
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(15, 23, 42, 0.14);
     border-radius: 22px;
-    background: #18181b;
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    background: #f1f5f9;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.24);
   }
   .hero > .navbar .navLinksOpen .navItem {
     justify-content: flex-start;
     height: 46px;
     padding: 0 18px;
     font-size: 14px;
-    color: #ffffff;
+    color: #111113;
   }
   .hero > .navbar .navLinksOpen .mobileNavDrawerExtras {
     display: block;
     margin-top: 10px;
     padding-top: 10px;
-    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    border-top: 1px solid rgba(15, 23, 42, 0.12);
   }
   .hero > .navbar .navLinksOpen .mobileDrawerSearchBtn {
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.28);
-    color: #ffffff;
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.14);
+    color: #111113;
   }
   .hero > .navbar .navLinksOpen .mobileDrawerCurrencyWrap {
     margin-top: 8px;
@@ -6226,10 +6228,10 @@ footer {
     justify-content: space-between;
     height: 44px;
     padding: 0 16px;
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.26);
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.14);
     border-radius: 12px;
-    color: #ffffff;
+    color: #111113;
   }
 }
 
