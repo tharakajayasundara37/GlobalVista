@@ -2441,8 +2441,8 @@ export default function Home() {
         </div>
 
         <header className="navbar container">
-          <Link className="logo" href="/" aria-label="GlobalVista home">
-            Global<span>Vista</span>
+          <Link className="logo" href="/" aria-label="GlobalVista home" title="GlobalVista">
+            <Globe2 size={22} strokeWidth={2.2} aria-hidden="true" />
           </Link>
 
           <nav className={`navLinks${mobileNavOpen ? ' navLinksOpen' : ''}`} aria-label="Main navigation">
@@ -2452,7 +2452,6 @@ export default function Home() {
               aria-current={activeNavSection === 'destinations' ? 'location' : undefined}
               onClick={() => { setActiveNavSection('destinations'); setMobileNavOpen(false); }}
             >
-              <HomeIcon size={19} strokeWidth={2.1} aria-hidden="true" />
               <span>{t.nav.destinations}</span>
             </a>
             <a
@@ -2461,7 +2460,6 @@ export default function Home() {
               aria-current={activeNavSection === 'experiences' ? 'location' : undefined}
               onClick={() => { setActiveNavSection('experiences'); setMobileNavOpen(false); }}
             >
-              <Plane size={20} strokeWidth={1.95} aria-hidden="true" />
               <span>{t.nav.experiences}</span>
             </a>
             <a
@@ -2470,7 +2468,6 @@ export default function Home() {
               aria-current={activeNavSection === 'offers' ? 'location' : undefined}
               onClick={() => { setActiveNavSection('offers'); setMobileNavOpen(false); }}
             >
-              <Gift size={19} strokeWidth={1.95} aria-hidden="true" />
               <span>{t.nav.specialOffers}</span>
             </a>
             <a
@@ -2479,7 +2476,6 @@ export default function Home() {
               aria-current={activeNavSection === 'reviews' ? 'location' : undefined}
               onClick={() => { setActiveNavSection('reviews'); setMobileNavOpen(false); }}
             >
-              <Star size={19} strokeWidth={1.95} aria-hidden="true" />
               <span>{t.nav.reflections}</span>
             </a>
             <a
@@ -2488,7 +2484,6 @@ export default function Home() {
               aria-current={activeNavSection === 'plans' ? 'location' : undefined}
               onClick={() => { setActiveNavSection('plans'); setMobileNavOpen(false); }}
             >
-              <CreditCard size={19} strokeWidth={1.95} aria-hidden="true" />
               <span>{t.nav.plans}</span>
             </a>
             {mobileNavOpen && (
@@ -2613,10 +2608,9 @@ export default function Home() {
                 <Link
                   className="navCta"
                   href="/admin"
-                  style={{ background: 'linear-gradient(135deg, #10b981 0%, #059669 100%)' }}
                 >
-                  <ShieldCheck size={18} strokeWidth={2} aria-hidden="true" />
-                  Admin Dashboard <ArrowRight size={17} />
+                  <ShieldCheck size={17} strokeWidth={2} aria-hidden="true" />
+                  Admin Dashboard
                 </Link>
                 <button
                   type="button"
@@ -2633,10 +2627,9 @@ export default function Home() {
                 <Link
                   className="navCta"
                   href="/guide/dashboard"
-                  style={{ background: 'linear-gradient(135deg, #f59e0b 0%, #d97706 100%)' }}
                 >
-                  <Plane size={18} strokeWidth={2} aria-hidden="true" />
-                  Guide Portal <ArrowRight size={17} />
+                  <Plane size={17} strokeWidth={2} aria-hidden="true" />
+                  Guide Portal
                 </Link>
                 <button
                   type="button"
@@ -2650,8 +2643,7 @@ export default function Home() {
               </>
             ) : (
               <Link className="navCta" href="/login">
-                <UserRound size={20} strokeWidth={1.9} aria-hidden="true" />
-                {t.nav.signIn} <ArrowRight size={19} />
+                {t.nav.signIn}
               </Link>
             )}
 

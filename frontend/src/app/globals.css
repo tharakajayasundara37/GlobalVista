@@ -5719,70 +5719,66 @@ footer {
 .hero > .navbar {
   position: relative;
   z-index: 50;
-  width: min(1540px, calc(100% - 32px));
-  height: 72px;
-  min-height: 72px;
+  width: min(1240px, calc(100% - 32px));
+  height: 64px;
+  min-height: 64px;
   margin: 0 auto;
-  padding: 0 16px 0 24px;
+  padding: 8px 10px;
   box-sizing: border-box;
 
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 14px;
 
   color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  border-radius: 22px;
-  background: rgba(10, 30, 48, 0.55);
-  -webkit-backdrop-filter: blur(20px);
-  backdrop-filter: blur(20px);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+  background: #141416;
+  box-shadow:
+    0 22px 48px rgba(0, 0, 0, 0.45),
+    0 4px 14px rgba(0, 0, 0, 0.28);
 
-  transition: box-shadow 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+  transition: box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease;
 }
 
 .hero > .navbar:hover {
-  background: rgba(10, 30, 48, 0.62);
-  border-color: rgba(130, 232, 255, 0.6);
+  background: #18181b;
+  border-color: rgba(255, 255, 255, 0.2);
   box-shadow:
-    0 30px 70px rgba(0, 0, 0, 0.4),
-    0 0 30px rgba(24, 184, 231, 0.2);
+    0 26px 56px rgba(0, 0, 0, 0.52),
+    0 6px 18px rgba(0, 0, 0, 0.32);
 }
 
-/* 1. Left Zone: Brand Logo */
+/* 1. Left Zone: Circular White Brand Badge */
 .hero > .navbar .logo {
   justify-self: start;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
   display: inline-flex;
   align-items: center;
-  gap: 0;
-  color: #ffffff;
-  font-size: 26px;
-  font-weight: 900;
-  letter-spacing: -1.2px;
-  white-space: nowrap;
-  line-height: 1;
+  justify-content: center;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #141416;
   text-decoration: none;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
-  transition: opacity 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, background 0.2s ease;
 }
 
 .hero > .navbar .logo:hover {
-  opacity: 0.92;
-  transform: translateY(-0.5px);
+  background: #f4f4f5;
+  transform: scale(1.04);
 }
 
-.hero > .navbar .logo span {
-  color: #82e8ff;
-}
-
-/* 2. Center Zone: Navigation Links (Dead Center) */
+/* 2. Center Zone: Navigation Links */
 .hero > .navbar .navLinks {
   justify-self: center;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 4px;
+  gap: 6px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -5792,57 +5788,38 @@ footer {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  height: 42px;
-  padding: 0 15px;
+  gap: 6px;
+  height: 40px;
+  padding: 0 14px;
   border: 1px solid transparent;
-  border-radius: 999px;
-  color: #ffffff;
+  border-radius: 9999px;
+  color: rgba(255, 255, 255, 0.84);
   background: transparent;
   font-size: 13.5px;
-  font-weight: 700;
-  letter-spacing: -0.15px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
   white-space: nowrap;
   text-decoration: none;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.22);
   line-height: 1;
-  transition: all 0.2s ease;
+  transition: color 0.2s ease, background 0.2s ease;
 }
 
 .hero > .navbar .navLinks .navItem::after {
   display: none;
 }
 
-.hero > .navbar .navLinks .navItem svg {
-  flex-shrink: 0;
-  color: rgba(255, 255, 255, 0.9);
-  opacity: 0.9;
-  transition: transform 0.2s ease, opacity 0.2s ease, color 0.2s ease;
-}
-
 .hero > .navbar .navLinks .navItem:hover {
   color: #ffffff;
-  background: rgba(255, 255, 255, 0.12);
-  border-color: rgba(130, 232, 255, 0.45);
-}
-
-.hero > .navbar .navLinks .navItem:hover svg {
-  color: #82e8ff;
-  opacity: 1;
-  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: transparent;
 }
 
 .hero > .navbar .navLinks .navItemActive,
 .hero > .navbar .navLinks .navItemActive:hover {
   color: #ffffff;
-  border-color: rgba(130, 232, 255, 0.58);
-  background: rgba(130, 232, 255, 0.18);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.22);
-}
-
-.hero > .navbar .navLinks .navItemActive svg {
-  opacity: 1;
-  color: #82e8ff;
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: none;
 }
 
 /* Hide mobile search helper in desktop nav links */
@@ -5992,27 +5969,26 @@ footer {
   align-items: center;
   justify-content: center;
   gap: 7px;
-  height: 42px;
-  padding: 0 16px;
-  border: 1px solid rgba(130, 232, 255, 0.65);
-  border-radius: 999px;
-  color: #ffffff;
-  background: linear-gradient(112deg, #14c8f1 0%, #079be8 52%, #0762d9 100%);
-  box-shadow: 0 8px 24px rgba(24, 184, 231, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.35);
-  font-size: 13px;
-  font-weight: 750;
+  height: 46px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 9999px;
+  color: #141416;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  font-size: 13.5px;
+  font-weight: 700;
   white-space: nowrap;
   line-height: 1;
   text-decoration: none;
   flex-shrink: 0;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
 }
 
 .hero > .navbar .navCta:hover {
-  color: #ffffff;
-  background: linear-gradient(112deg, #1ed3f7 0%, #0aa8ef 52%, #0569e1 100%);
-  border-color: #82e8ff;
-  box-shadow: 0 12px 28px rgba(24, 184, 231, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  color: #141416;
+  background: #f1f5f9;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
   transform: translateY(-1px);
 }
 
@@ -6079,11 +6055,9 @@ footer {
 /* Card-matched dark glass dropdown popovers inside navbar */
 .hero > .navbar .navbarLanguageDropdown,
 .hero > .navbar .navbarCurrencyDropdown {
-  background: rgba(10, 30, 48, 0.96);
-  -webkit-backdrop-filter: blur(20px);
-  backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48);
+  background: #18181b;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
   color: #ffffff;
 }
 
@@ -6217,12 +6191,10 @@ footer {
     align-items: stretch;
     gap: 4px;
     padding: 14px;
-    border: 1px solid rgba(255, 255, 255, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.14);
     border-radius: 22px;
-    background: rgba(10, 30, 48, 0.96);
-    -webkit-backdrop-filter: blur(20px);
-    backdrop-filter: blur(20px);
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    background: #18181b;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
   }
   .hero > .navbar .navLinksOpen .navItem {
     justify-content: flex-start;
