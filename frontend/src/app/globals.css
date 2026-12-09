@@ -73,7 +73,7 @@ img {
   overflow: visible;
   color: #fff;
   background: #071b2b;
-  padding-top: 22px;
+  padding-top: 104px;
   padding-bottom: 95px;
 }
 
@@ -5717,12 +5717,15 @@ footer {
    ============================================================ */
 
 .hero > .navbar {
-  position: relative;
-  z-index: 50;
+  position: fixed;
+  top: 18px;
+  left: 50%;
+  transform: translate3d(-50%, 0, 0);
+  z-index: 60;
   width: min(1240px, calc(100% - 32px));
   height: 64px;
   min-height: 64px;
-  margin: 0 auto;
+  margin: 0;
   padding: 8px 10px;
   box-sizing: border-box;
 
@@ -5739,7 +5742,18 @@ footer {
     0 20px 44px rgba(15, 23, 42, 0.24),
     0 4px 12px rgba(15, 23, 42, 0.12);
 
-  transition: box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+  transition:
+    transform 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.24s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.hero > .navbar.navbarHidden {
+  transform: translate3d(-50%, calc(-100% - 28px), 0);
+  opacity: 0;
+  pointer-events: none;
 }
 
 .hero > .navbar:hover {

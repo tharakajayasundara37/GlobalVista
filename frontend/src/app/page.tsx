@@ -536,6 +536,32 @@ export default function Home() {
   // Navigation styling and responsive mobile menu only.
   const [activeNavSection, setActiveNavSection] = useState('destinations');
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
+  const [isNavbarHidden, setIsNavbarHidden] = useState(false);
+  const lastScrollYRef = useRef(0);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const currentY = window.scrollY;
+      if (mobileNavOpen) {
+        setIsNavbarHidden(false);
+        lastScrollYRef.current = currentY;
+        return;
+      }
+
+      if (currentY <= 80) {
+        setIsNavbarHidden(false);
+      } else if (currentY > lastScrollYRef.current + 8) {
+        setIsNavbarHidden(true);
+      } else if (currentY < lastScrollYRef.current - 8) {
+        setIsNavbarHidden(false);
+      }
+
+      lastScrollYRef.current = currentY;
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, [mobileNavOpen]);
 
   const [
     packages,
@@ -2440,7 +2466,7 @@ export default function Home() {
           />
         </div>
 
-        <header className="navbar container">
+        <header className={`navbar container${isNavbarHidden ? ' navbarHidden' : ''}`}>
           <Link className="logo" href="/" aria-label="GlobalVista home" title="GlobalVista">
             <Globe2 size={22} strokeWidth={2.2} aria-hidden="true" />
           </Link>
